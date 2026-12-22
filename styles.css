@@ -92,8 +92,8 @@ body {
     left: 0;
     top: 0;
     width: 100%;
-    background: white !important;
-    color: #0F172A !important;
+    background: black !important;
+    color: #00070d !important;
     padding: 20px !important;
     box-shadow: none !important;
   }
