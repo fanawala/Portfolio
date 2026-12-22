@@ -1,6 +1,6 @@
-# Personal Portfolio Website
+#Portfolio Website
 
-Welcome to my personal portfolio!
+my personal portfolio!
 
 About Me
 I am an IT Diploma student interested in App Development.
